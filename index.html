@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shagun Solar (शगुन सोलर) | Rooftop Solar Installation in Uttar Pradesh (₹1,08,000 Subsidy)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Devanagari for clean bilingual typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+                    },
+                    colors: {
+                        solar: {
+                            green: '#047857',      // Deep trustworthy emerald green
+                            lightGreen: '#ecfdf5',
+                            blue: '#0f172a',       // Deep navy/slate for contrast
+                            sky: '#0284c7',        // Solar panel blue
+                            gold: '#f59e0b',       // Warm sun gold
+                            goldHover: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Range Slider Styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 24px;
+            width: 24px;
+            border-radius: 50%;
+            background: #f59e0b;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+            cursor: pointer;
+            margin-top: -8px;
+            transition: transform 0.15s ease;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.15);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 8px;
+            cursor: pointer;
+            background: #cbd5e1;
+            border-radius: 999px;
+        }
+        .hero-pattern {
+            background-color: #064e3b;
+            background-image: radial-gradient(at 80% 20%, rgba(245, 158, 11, 0.18) 0px, transparent 50%),
+                              radial-gradient(at 10% 80%, rgba(2, 132, 199, 0.25) 0px, transparent 50%);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-400 selection:text-slate-900">
+
+    <!-- Top Announcement Bar (Bilingual Touch) -->
+    <div class="bg-slate-900 text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center sm:text-left">
+            <p class="flex items-center gap-1.5">
+                <span class="inline-block w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                <span><strong>PM Surya Ghar + UP Govt. Yojana:</strong> पायें <strong>₹1,08,000</strong> तक की कुल सरकारी सब्सिडी (₹78,000 केंद्र + ₹30,000 यूपी सरकार)!</span>
+            </p>
+            <div class="flex items-center gap-4 text-amber-400 font-medium">
+                <span class="hidden md:inline">Serving All Uttar Pradesh (UPPCL / UPNEDA)</span>
+                <a href="tel:+918754700321" class="hover:underline flex items-center gap-1">
+                    <i data-lucide="phone" class="w-3.5 h-3.5"></i> +91 87547 00321
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. Sticky Navbar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-emerald-600 to-teal-800 flex items-center justify-center text-amber-400 shadow-md group-hover:shadow-lg transition-all">
+                        <i data-lucide="sun" class="w-7 h-7 stroke-[2.2]"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900">Shagun<span class="text-emerald-700">Solar</span></span>
+                        </div>
+                        <p class="text-[11px] font-semibold text-amber-600 tracking-wide">शगुन सोलर • शुभ ऊर्जा, बचत हमेशा</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-600">
+                    <a href="#home" class="hover:text-emerald-700 transition-colors">Home</a>
+                    <a href="#calculator" class="hover:text-emerald-700 transition-colors flex items-center gap-1">
+                        Solar Calculator <span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-1.5 py-0.5 rounded">FREE</span>
+                    </a>
+                    <a href="#services" class="hover:text-emerald-700 transition-colors">Services</a>
+                    <a href="#packages" class="hover:text-emerald-700 transition-colors">Subsidy & Packages</a>
+                    <a href="#why-us" class="hover:text-emerald-700 transition-colors">Why Us</a>
+                </nav>
+
+                <!-- CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5">
+                        <span>Get Free Quote</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Home</a>
+            <a href="#calculator" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Solar Savings Calculator</a>
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Our Services</a>
+            <a href="#packages" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Subsidy & Packages</a>
+            <a href="#why-us" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-emerald-50 hover:text-emerald-700">Why Choose Shagun Solar</a>
+            <div class="pt-2">
+                <a href="#contact" class="mobile-link flex justify-center items-center gap-2 w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3.5 rounded-xl shadow">
+                    <span>Book Free Site Survey</span>
+                    <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-pattern relative text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-emerald-900/80 border border-emerald-500/40 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-emerald-200 backdrop-blur-sm">
+                        <i data-lucide="award" class="w-4 h-4 text-amber-400"></i>
+                        <span>Trusted UPNEDA & UPPCL Solar Partner in Uttar Pradesh</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.15]">
+                        Switch to Clean Solar Energy & Save Up to <span class="text-amber-400 underline decoration-amber-400/40 underline-offset-8">90% on Electricity Bills</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-emerald-100/90 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        बिजली के भारी बिलों से पाएं आजादी! हम पूरे <strong>उत्तर प्रदेश (Uttar Pradesh)</strong> में <strong>Residential, Commercial & Industrial Rooftop Solar Installations</strong> के साथ <strong>₹1,08,000 तक की सरकारी सब्सिडी</strong> और UPPCL नेट-मीटरिंग की पूरी सुविधा देते हैं।
+                    </p>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#calculator" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-base px-7 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-0.5">
+                            <i data-lucide="calculator" class="w-5 h-5"></i>
+                            <span>Calculate Your Savings</span>
+                        </a>
+                        <a href="#contact" class="w-full sm:w-auto inline-flex justify-center items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-base px-7 py-4 rounded-xl backdrop-blur-sm transition-all">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-amber-400"></i>
+                            <span>Book Free Site Survey</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-emerald-700/60 text-left">
+                        <div class="bg-emerald-950/50 border border-emerald-700/50 p-3 rounded-xl flex items-start gap-2.5">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+                            <div>
+                                <p class="text-xs font-bold text-white">MNRE Approved</p>
+                                <p class="text-[11px] text-emerald-200/80">ALMM Certified</p>
+                            </div>
+                        </div>
+                        <div class="bg-emerald-950/50 border border-emerald-700/50 p-3 rounded-xl flex items-start gap-2.5">
+                            <i data-lucide="cpu" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+                            <div>
+                                <p class="text-xs font-bold text-white">TOPCon & Bifacial</p>
+                                <p class="text-[11px] text-emerald-200/80">N-Type High Output</p>
+                            </div>
+                        </div>
+                        <div class="bg-emerald-950/50 border border-emerald-700/50 p-3 rounded-xl flex items-start gap-2.5">
+                            <i data-lucide="clock" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+                            <div>
+                                <p class="text-xs font-bold text-white">25-Year Warranty</p>
+                                <p class="text-[11px] text-emerald-200/80">Performance Guarantee</p>
+                            </div>
+                        </div>
+                        <div class="bg-emerald-950/50 border border-emerald-700/50 p-3 rounded-xl flex items-start gap-2.5">
+                            <i data-lucide="indian-rupee" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+                            <div>
+                                <p class="text-xs font-bold text-white">₹1,08,000 Subsidy</p>
+                                <p class="text-[11px] text-emerald-200/80">Central + UP State DBT</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Card / Illustrated Solar Roof Graphic -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-5 sm:p-6 shadow-2xl relative">
+                        <!-- Custom SVG Rooftop Solar Illustration -->
+                        <div class="rounded-2xl overflow-hidden bg-gradient-to-b from-sky-900 via-sky-800 to-emerald-900 p-4 border border-white/10">
+                            <svg viewBox="0 0 400 250" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Glowing Sun -->
+                                <circle cx="330" cy="52" r="28" fill="#F59E0B" fill-opacity="0.25"/>
+                                <circle cx="330" cy="52" r="18" fill="#FBBF24"/>
+                                <!-- Sun rays -->
+                                <path d="M300 72L220 115" stroke="#FCD34D" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+                                <path d="M312 82L255 130" stroke="#FCD34D" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.7"/>
+                                <!-- House Base -->
+                                <rect x="45" y="145" width="230" height="85" rx="6" fill="#F8FAFC"/>
+                                <rect x="45" y="145" width="230" height="12" fill="#CBD5E1"/>
+                                <!-- Windows & Door -->
+                                <rect x="75" y="172" width="38" height="35" rx="4" fill="#0284C7" fill-opacity="0.2" stroke="#0284C7" stroke-width="2"/>
+                                <rect x="135" y="172" width="38" height="35" rx="4" fill="#0284C7" fill-opacity="0.2" stroke="#0284C7" stroke-width="2"/>
+                                <rect x="200" y="168" width="42" height="62" rx="4" fill="#047857"/>
+                                <!-- GI Elevated Solar Structure -->
+                                <line x1="70" y1="145" x2="70" y2="115" stroke="#94A3B8" stroke-width="4"/>
+                                <line x1="155" y1="145" x2="155" y2="100" stroke="#94A3B8" stroke-width="4"/>
+                                <line x1="245" y1="145" x2="245" y2="85" stroke="#94A3B8" stroke-width="4"/>
+                                <!-- TOPCon Bifacial Solar Panel Array -->
+                                <polygon points="55,115 260,80 280,105 75,140" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+                                <!-- Solar Grid Lines -->
+                                <line x1="106" y1="106" x2="126" y2="131" stroke="#38BDF8" stroke-width="1" opacity="0.6"/>
+                                <line x1="157" y1="97" x2="177" y2="122" stroke="#38BDF8" stroke-width="1" opacity="0.6"/>
+                                <line x1="208" y1="89" x2="228" y2="114" stroke="#38BDF8" stroke-width="1" opacity="0.6"/>
+                                <line x1="65" y1="127" x2="270" y2="92" stroke="#38BDF8" stroke-width="1" opacity="0.6"/>
+                                <!-- Net Meter Box -->
+                                <rect x="295" y="155" width="60" height="75" rx="8" fill="#1E293B" stroke="#10B981" stroke-width="2"/>
+                                <rect x="307" y="168" width="36" height="18" rx="3" fill="#10B981"/>
+                                <text x="325" y="180" text-anchor="middle" fill="#064E3B" font-size="9" font-weight="bold">EXPORT</text>
+                                <path d="M275 185H295" stroke="#10B981" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+
+                        <!-- Live Savings Snapshot Badge -->
+                        <div class="mt-4 bg-white text-slate-900 rounded-2xl p-4 shadow-lg flex items-center justify-between gap-4">
+                            <div>
+                                <span class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Average 3 kW Home System (UP)</span>
+                                <p class="text-lg sm:text-xl font-extrabold text-slate-900">Save ₹45,000+ / Year</p>
+                                <p class="text-xs text-slate-500">Payback in just 2.5 to 3 years!</p>
+                            </div>
+                            <div class="bg-emerald-100 text-emerald-800 px-3 py-2 rounded-xl text-center shrink-0">
+                                <span class="block text-xs font-bold">Total UP Subsidy</span>
+                                <span class="text-base font-extrabold">₹1,08,000</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Interactive Solar Savings & System Size Calculator -->
+    <section id="calculator" class="py-16 sm:py-24 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">
+                    Instant Solar Estimator • सोलर कैलकुलेटर
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Calculate Your Solar Size, Subsidy & Savings
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    अपना मासिक बिजली बिल चुनें और जानें कि आपको कितने किलोवाट (kW) का सोलर प्लांट चाहिए और कितनी सरकारी सब्सिडी मिलेगी।
+                </p>
+            </div>
+
+            <!-- Calculator Card -->
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+                <div class="grid lg:grid-cols-12">
+                    
+                    <!-- Left Controls -->
+                    <div class="lg:col-span-6 p-6 sm:p-10 bg-white flex flex-col justify-between space-y-8">
+                        <div>
+                            <!-- Property Type Toggle -->
+                            <label class="block text-sm font-bold text-slate-700 mb-3">1. Select Property Type (प्रॉपर्टी का प्रकार चुनें)</label>
+                            <div class="grid grid-cols-2 gap-3 p-1.5 bg-slate-100 rounded-2xl">
+                                <button type="button" id="btn-residential" onclick="setPropertyType('residential')" class="py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 bg-emerald-700 text-white shadow transition-all">
+                                    <i data-lucide="home" class="w-4 h-4"></i>
+                                    <span>Residential (घरेलू)</span>
+                                </button>
+                                <button type="button" id="btn-commercial" onclick="setPropertyType('commercial')" class="py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 text-slate-600 hover:text-slate-900 transition-all">
+                                    <i data-lucide="building-2" class="w-4 h-4"></i>
+                                    <span>Commercial / Factory</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Monthly Electricity Bill Slider & Input -->
+                        <div>
+                            <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
+                                <label for="bill-input" class="text-sm font-bold text-slate-700">2. Average Monthly Electricity Bill (मासिक बिजली बिल)</label>
+                                <div class="relative w-36">
+                                    <span class="absolute left-3.5 top-1/2 -translate-y-1/2 font-bold text-slate-500">₹</span>
+                                    <input type="number" id="bill-input" min="500" max="200000" step="100" value="4000" class="w-full pl-8 pr-3 py-2 bg-emerald-50 border-2 border-emerald-600 rounded-xl font-extrabold text-emerald-900 text-right focus:outline-none">
+                                </div>
+                            </div>
+
+                            <input type="range" id="bill-slider" min="500" max="50000" step="250" value="4000" class="my-3">
+                            
+                            <div class="flex justify-between text-xs font-medium text-slate-400">
+                                <span>₹500</span>
+                                <span>₹10,000</span>
+                                <span>₹25,000</span>
+                                <span>₹50,000+</span>
+                            </div>
+                        </div>
+
+                        <!-- Info Box regarding Subsidy Rules -->
+                        <div id="subsidy-note" class="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex items-start gap-3">
+                            <i data-lucide="info" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
+                            <div class="text-xs sm:text-sm text-amber-900">
+                                <strong>Uttar Pradesh Double Subsidy Slab (Central + UPNEDA):</strong><br>
+                                • <strong>1 kW:</strong> ₹30,000 (केंद्र) + ₹15,000 (UP) = <strong>₹45,000</strong><br>
+                                • <strong>2 kW:</strong> ₹60,000 (केंद्र) + ₹30,000 (UP) = <strong>₹90,000</strong><br>
+                                • <strong>3 kW & above:</strong> ₹78,000 (केंद्र) + ₹30,000 (UP) = <strong>₹1,08,000 Total DBT!</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Results Dashboard -->
+                    <div class="lg:col-span-6 p-6 sm:p-10 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950 text-white flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between border-b border-slate-700/80 pb-4 mb-6">
+                                <div>
+                                    <p class="text-xs uppercase tracking-wider text-emerald-400 font-bold">Recommended Solar System</p>
+                                    <h3 id="res-kw" class="text-3xl sm:text-4xl font-extrabold text-amber-400 mt-1">3 kW System</h3>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-xs text-slate-400">Shadow-Free Roof Area</p>
+                                    <p id="res-area" class="text-lg sm:text-xl font-bold text-white mt-1">300 sq. ft.</p>
+                                </div>
+                            </div>
+
+                            <!-- Cost & Subsidy Breakdown -->
+                            <div class="space-y-3 text-sm sm:text-base">
+                                <div class="flex justify-between items-center py-2 border-b border-slate-800">
+                                    <span class="text-slate-300">Estimated Total System Cost:</span>
+                                    <span id="res-total-cost" class="font-bold text-white">₹1,86,000</span>
+                                </div>
+                                <div id="row-central-subsidy" class="flex justify-between items-center py-1.5 border-b border-slate-800/70">
+                                    <span class="text-emerald-300 flex items-center gap-1.5 text-sm">
+                                        <i data-lucide="badge-check" class="w-4 h-4"></i> Central Govt. Subsidy (PM Surya Ghar):
+                                    </span>
+                                    <span id="res-central-subsidy" class="font-semibold text-emerald-400">- ₹78,000</span>
+                                </div>
+                                <div id="row-state-subsidy" class="flex justify-between items-center py-1.5 border-b border-slate-800/70">
+                                    <span class="text-emerald-300 flex items-center gap-1.5 text-sm">
+                                        <i data-lucide="landmark" class="w-4 h-4"></i> UP State Govt. Subsidy (UPNEDA):
+                                    </span>
+                                    <span id="res-state-subsidy" class="font-semibold text-emerald-400">- ₹30,000</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-slate-800">
+                                    <span class="text-emerald-200 font-bold flex items-center gap-1.5">
+                                        <i data-lucide="sparkles" class="w-4 h-4 text-amber-400"></i> Total Combined Subsidy:
+                                    </span>
+                                    <span id="res-subsidy" class="font-extrabold text-emerald-400">- ₹1,08,000</span>
+                                </div>
+                                <div class="flex justify-between items-center py-3 bg-white/10 px-4 rounded-xl">
+                                    <span class="font-bold text-white">Net Effective Cost to You:</span>
+                                    <span id="res-net-cost" class="text-xl sm:text-2xl font-extrabold text-amber-400">₹78,000</span>
+                                </div>
+                            </div>
+
+                            <!-- Annual Savings Highlight -->
+                            <div class="mt-6 bg-emerald-900/50 border border-emerald-500/30 rounded-2xl p-4 flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center text-emerald-300">
+                                        <i data-lucide="trending-up" class="w-6 h-6"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-emerald-200">Estimated Annual Savings</p>
+                                        <p id="res-savings" class="text-xl sm:text-2xl font-extrabold text-white">₹43,200 / year</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-lg font-semibold">~90% Bill Cut</span>
+                            </div>
+                        </div>
+
+                        <!-- Prefill CTA -->
+                        <div class="mt-8">
+                            <button type="button" onclick="applyCalculatorToForm()" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-4 px-6 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 text-base">
+                                <span>Request Quote for This System</span>
+                                <i data-lucide="arrow-right-circle" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Services Section -->
+    <section id="services" class="py-16 sm:py-24 bg-white border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">
+                    Complete Solar EPC Solutions
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Our Specialized Solar Services
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    डिज़ाइन से लेकर नेट-मीटरिंग और सरकारी सब्सिडी तक — शगुन सोलर देता है संपूर्ण समाधान।
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Service 1 -->
+                <div class="group bg-slate-50 hover:bg-white border border-slate-200/80 hover:border-emerald-500/40 rounded-2xl p-7 transition-all hover:shadow-xl">
+                    <div class="w-13 h-13 w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white flex items-center justify-center mb-5 transition-colors">
+                        <i data-lucide="zap" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">On-Grid Rooftop Solar Systems</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Connect directly to UPPCL (PVVNL, MVVNL, DVVNL, PuVVNL) power grids. Export surplus daytime solar electricity via net metering and slash your monthly bill by up to 90%.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group bg-slate-50 hover:bg-white border border-slate-200/80 hover:border-emerald-500/40 rounded-2xl p-7 transition-all hover:shadow-xl">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 group-hover:bg-amber-500 group-hover:text-slate-950 flex items-center justify-center mb-5 transition-colors">
+                        <i data-lucide="battery-charging" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Off-Grid & Hybrid Solar Solutions</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Ideal for areas with frequent power cuts. Store solar energy in high-efficiency Lithium/Tubular batteries for uninterrupted 24x7 backup for homes, farms & offices.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-slate-50 hover:bg-white border border-slate-200/80 hover:border-emerald-500/40 rounded-2xl p-7 transition-all hover:shadow-xl">
+                    <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 group-hover:bg-sky-600 group-hover:text-white flex items-center justify-center mb-5 transition-colors">
+                        <i data-lucide="sun-medium" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">TOPCon & Bifacial Panel Installation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        We install latest DCR / ALMM N-Type TOPCon & Mono PERC Bifacial Tier-1 panels (Waaree, Adani, Tata, Vikram) that generate higher power even in low light and extreme UP summer heat.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="group bg-slate-50 hover:bg-white border border-slate-200/80 hover:border-emerald-500/40 rounded-2xl p-7 transition-all hover:shadow-xl">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 group-hover:bg-emerald-700 group-hover:text-white flex items-center justify-center mb-5 transition-colors">
+                        <i data-lucide="shield" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Heavy-Duty GI Structure & Earthing</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Hot-dip galvanized rust-proof elevated structures engineered to withstand 150 km/h wind speeds, paired with 3-pit copper chemical earthing and lightning arrestors.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="group bg-slate-50 hover:bg-white border border-slate-200/80 hover:border-emerald-500/40 rounded-2xl p-7 transition-all hover:shadow-xl">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 group-hover:bg-amber-500 group-hover:text-slate-950 flex items-center justify-center mb-5 transition-colors">
+                        <i data-lucide="file-check-2" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Net Metering & Subsidy Support</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Zero paperwork hassle! Our dedicated team handles National Portal registration, DISCOM technical feasibility, bi-directional meter installation, and subsidy release.
+                    </p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="group bg-slate-50 hover:bg-white border border-slate-200/80 hover:border-emerald-500/40 rounded-2xl p-7 transition-all hover:shadow-xl">
+                    <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 group-hover:bg-sky-600 group-hover:text-white flex items-center justify-center mb-5 transition-colors">
+                        <i data-lucide="wrench" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Annual Maintenance & Cleaning (AMC)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Dust in Uttar Pradesh can reduce output by 20%. Our scheduled AMC includes professional panel cleaning, inverter health checks, and remote app monitoring support.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Popular Residential & Commercial Packages -->
+    <section id="packages" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">
+                    Transparent Pricing & Subsidy Slabs
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+                    Popular Rooftop Solar Packages
+                </h2>
+                <p class="mt-3 text-slate-600 text-base sm:text-lg">
+                    अपने घर या व्यापार की जरूरत के हिसाब से सबसे बेहतर सोलर पैकेज चुनें।
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 items-stretch">
+                
+                <!-- Package 1: 3 kW Home Starter -->
+                <div class="bg-white rounded-3xl border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Ideal for 2-3 BHK Home</span>
+                                <h3 class="text-2xl font-extrabold text-slate-900 mt-1">3 kW Home Starter</h3>
+                            </div>
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1 rounded-full">₹1,08,000 Subsidy</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-6">Easily runs 1.5 Ton AC, Refrigerator, LED TV, Fans, Lights & Washing Machine.</p>
+
+                        <div class="bg-slate-50 rounded-2xl p-4 mb-6 space-y-2 border border-slate-100">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Daily Generation:</span>
+                                <span class="font-bold text-slate-900">12 – 15 Units / day</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Roof Space Needed:</span>
+                                <span class="font-bold text-slate-900">~300 sq. ft.</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Inverter Type:</span>
+                                <span class="font-bold text-slate-900">On-Grid / Hybrid Ready</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Central + UP Subsidy:</span>
+                                <span class="font-bold text-emerald-700">₹78k + ₹30k = ₹1,08,000</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>6 Nos. x 540W/550W DCR TOPCon Bifacial Panels</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Smart Wi-Fi Enabled Grid-Tie Inverter</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Complete UPPCL Net Metering & Subsidy Filing</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectPackage('3 kW Home Starter')" class="w-full py-3.5 px-5 rounded-xl border-2 border-emerald-700 text-emerald-800 hover:bg-emerald-700 hover:text-white font-bold transition-colors">
+                        Enquire for 3 kW Package
+                    </button>
+                </div>
+
+                <!-- Package 2: 5 kW Family Plus (Most Popular) -->
+                <div class="bg-slate-900 text-white rounded-3xl border-2 border-amber-400 p-7 sm:p-8 shadow-2xl relative flex flex-col justify-between lg:-translate-y-3">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-amber-400 text-slate-950 text-xs font-extrabold uppercase tracking-wider px-4 py-1 rounded-full shadow">
+                        Most Popular • सबसे लोकप्रिय
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between items-start mb-4 mt-2">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Large Home / Villa</span>
+                                <h3 class="text-2xl font-extrabold text-white mt-1">5 kW Family Plus</h3>
+                            </div>
+                            <span class="bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-extrabold px-3 py-1 rounded-full">₹1,08,000 Subsidy</span>
+                        </div>
+                        <p class="text-sm text-slate-300 mb-6">Powers 2 ACs, Submersible Pump, Geyser, Kitchen Appliances & entire home load.</p>
+
+                        <div class="bg-white/10 rounded-2xl p-4 mb-6 space-y-2 border border-white/10">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-300">Daily Generation:</span>
+                                <span class="font-bold text-amber-400">20 – 25 Units / day</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-300">Roof Space Needed:</span>
+                                <span class="font-bold text-white">~500 sq. ft.</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-300">Inverter Type:</span>
+                                <span class="font-bold text-white">Single / Three Phase On-Grid</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-300">Central + UP Subsidy:</span>
+                                <span class="font-bold text-emerald-400">₹78k + ₹30k = ₹1,08,000</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-200 mb-8">
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                                <span>9-10 Nos. x 550W DCR N-Type TOPCon Panels</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                                <span>Elevated Walk-Under GI Structure Option</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                                <span>5 Years Free Preventive Maintenance Check</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectPackage('5 kW Family Plus')" class="w-full py-4 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold shadow-lg transition-colors">
+                        Book Free Survey for 5 kW
+                    </button>
+                </div>
+
+                <!-- Package 3: 10 kW Commercial / Large Home -->
+                <div class="bg-white rounded-3xl border border-slate-200 p-7 sm:p-8 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Shops, Schools, Clinics & Villas</span>
+                                <h3 class="text-2xl font-extrabold text-slate-900 mt-1">10 kW Commercial / Pro</h3>
+                            </div>
+                            <span class="bg-sky-100 text-sky-800 text-xs font-extrabold px-3 py-1 rounded-full">₹1.08L / Tax Benefit</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-6">Heavy-duty generation for commercial buildings, cold stores, clinics & joint families.</p>
+
+                        <div class="bg-slate-50 rounded-2xl p-4 mb-6 space-y-2 border border-slate-100">
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Daily Generation:</span>
+                                <span class="font-bold text-slate-900">40 – 48 Units / day</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Roof Space Needed:</span>
+                                <span class="font-bold text-slate-900">~950 sq. ft.</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Inverter Type:</span>
+                                <span class="font-bold text-slate-900">3-Phase On-Grid / Hybrid</span>
+                            </div>
+                            <div class="flex justify-between text-sm">
+                                <span class="text-slate-600">Subsidy / Tax Benefit:</span>
+                                <span class="font-bold text-sky-700">₹1,08,000 (Home) / 40% Dep.</span>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>18 Nos. x 550W/580W Bifacial Solar Modules</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>3-Phase Smart String Inverter + ACDB/DCDB</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+                                <span>Priority UPPCL Load Enhancement Support</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button onclick="selectPackage('10 kW Commercial / Large Home')" class="w-full py-3.5 px-5 rounded-xl border-2 border-slate-900 text-slate-900 hover:bg-slate-900 hover:text-white font-bold transition-colors">
+                        Get Commercial Proposal
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Why Choose Shagun Solar -->
+    <section id="why-us" class="py-16 sm:py-24 bg-emerald-950 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-5">
+                    <span class="inline-block bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                        Why Choose Shagun Solar
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">
+                        Engineering Excellence Meets Honest Local Service
+                    </h2>
+                    <p class="text-emerald-100/85 text-base leading-relaxed">
+                        सोलर लगवाना 25 साल का निवेश है। Shagun Solar ensures top-tier DCR components, weather-proof installation, and prompt after-sales support across Uttar Pradesh.
+                    </p>
+                    <div class="pt-2 flex items-center gap-6">
+                        <div>
+                            <p class="text-3xl font-extrabold text-amber-400">500+</p>
+                            <p class="text-xs text-emerald-200">Happy Rooftops</p>
+                        </div>
+                        <div class="h-10 w-px bg-emerald-800"></div>
+                        <div>
+                            <p class="text-3xl font-extrabold text-amber-400">3.5 MW+</p>
+                            <p class="text-xs text-emerald-200">Solar Installed</p>
+                        </div>
+                        <div class="h-10 w-px bg-emerald-800"></div>
+                        <div>
+                            <p class="text-3xl font-extrabold text-amber-400">15 Days</p>
+                            <p class="text-xs text-emerald-200">Avg. Commissioning</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                        <div class="w-11 h-11 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center mb-4">
+                            <i data-lucide="hard-hat" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Expert Engineering Team</h3>
+                        <p class="text-sm text-emerald-100/80">
+                            3D shadow analysis before installation to ensure zero shading loss and maximum unit generation throughout all seasons.
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-400/20 text-emerald-300 flex items-center justify-center mb-4">
+                            <i data-lucide="compass" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Precision Tilt & Structure</h3>
+                        <p class="text-sm text-emerald-100/80">
+                            Panels mounted at the exact Uttar Pradesh latitude tilt angle with anchor-fastened, waterproofed chemical grouting—zero roof leakage!
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                        <div class="w-11 h-11 rounded-xl bg-sky-400/20 text-sky-300 flex items-center justify-center mb-4">
+                            <i data-lucide="receipt" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Zero Hidden Charges</h3>
+                        <p class="text-sm text-emerald-100/80">
+                            100% transparent turnkey quotation covering panels, inverter, GI structure, DC/AC cables, earthing, and net-metering fees.
+                        </p>
+                    </div>
+
+                    <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                        <div class="w-11 h-11 rounded-xl bg-amber-400/20 text-amber-400 flex items-center justify-center mb-4">
+                            <i data-lucide="rocket" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">Fast Commissioning & Support</h3>
+                        <p class="text-sm text-emerald-100/80">
+                            Swift installation within 3–5 days of material dispatch and dedicated local technicians for quick on-site resolution.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Interactive Contact / Free Site Survey Form -->
+    <section id="contact" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-50 border border-slate-200 rounded-3xl overflow-hidden shadow-xl">
+                <div class="grid lg:grid-cols-12">
+                    
+                    <!-- Contact Info & Direct Actions -->
+                    <div class="lg:col-span-5 bg-gradient-to-br from-emerald-800 to-teal-950 text-white p-8 sm:p-10 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block bg-white/15 text-amber-300 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+                                Free Rooftop Inspection
+                            </span>
+                            <h2 class="text-2xl sm:text-3xl font-extrabold leading-snug">
+                                Book Your Free Site Survey Today!
+                            </h2>
+                            <p class="mt-3 text-emerald-100/90 text-sm sm:text-base leading-relaxed">
+                                हमारे सोलर इंजीनियर आपकी छत का निरीक्षण करेंगे, सही सिस्टम साइज़ बताएंगे और सब्सिडी की पूरी जानकारी देंगे — बिल्कुल निःशुल्क।
+                            </p>
+
+                            <div class="mt-8 space-y-5 text-sm">
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 shrink-0">
+                                        <i data-lucide="phone-call" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-200 text-xs">Call Solar Helpline</p>
+                                        <a href="tel:+918754700321" class="text-base font-bold hover:text-amber-300">+91 87547 00321</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 shrink-0">
+                                        <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-200 text-xs">Service Regions (All Uttar Pradesh)</p>
+                                        <p class="font-semibold">Meerut, Muzaffarnagar, Ghaziabad, Noida, Baghpat, Saharanpur, Shamli, Bulandshahr, Hapur, Moradabad, Bareilly, Lucknow, Kanpur, Agra & All UP Districts</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start gap-3.5">
+                                    <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-amber-400 shrink-0">
+                                        <i data-lucide="mail" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-emerald-200 text-xs">Email Us</p>
+                                        <a href="mailto:somparveen0@gmail.com" class="font-semibold hover:text-amber-300">somparveen0@gmail.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct WhatsApp & Call Quick Buttons -->
+                        <div class="mt-10 pt-6 border-t border-emerald-700/60 grid grid-cols-2 gap-3">
+                            <a href="https://wa.me/918754700321?text=Hello%20Shagun%20Solar,%20I%20am%20interested%20in%20Rooftop%20Solar%20Installation%20in%20Uttar%20Pradesh%20with%20Rs%201,08,000%20subsidy." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-bold py-3 px-4 rounded-xl text-sm shadow transition-all">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                            <a href="tel:+918754700321" class="flex items-center justify-center gap-2 bg-white hover:bg-slate-100 text-slate-900 font-bold py-3 px-4 rounded-xl text-sm shadow transition-all">
+                                <i data-lucide="phone" class="w-4 h-4 text-emerald-700"></i>
+                                <span>Call Now</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Form Area -->
+                    <div class="lg:col-span-7 p-8 sm:p-10 bg-white">
+                        <!-- Form Element -->
+                        <form id="survey-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="full-name" class="block text-sm font-bold text-slate-700 mb-1.5">Full Name (पूरा नाम) *</label>
+                                    <input type="text" id="full-name" required placeholder="e.g. Parveen Som" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none text-slate-900">
+                                </div>
+                                <div>
+                                    <label for="phone-number" class="block text-sm font-bold text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                                    <input type="tel" id="phone-number" required pattern="[0-9+\s-]{10,15}" placeholder="e.g. 87547 00321" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none text-slate-900">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="city-village" class="block text-sm font-bold text-slate-700 mb-1.5">City / Village & UP District *</label>
+                                    <input type="text" id="city-village" required placeholder="e.g. Meerut / Muzaffarnagar / Ghaziabad" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none text-slate-900">
+                                </div>
+                                <div>
+                                    <label for="phone-number" class="block text-sm font-bold text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                                    <input type="tel" id="phone-number" required pattern="[0-9+\s-]{10,15}" placeholder="e.g. 98765 43210" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none text-slate-900">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="city-village" class="block text-sm font-bold text-slate-700 mb-1.5">City / Village & District *</label>
+                                    <input type="text" id="city-village" required placeholder="e.g. Panipat / Meerut / Karnal" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none text-slate-900">
+                                </div>
+                                <div>
+                                    <label for="system-capacity" class="block text-sm font-bold text-slate-700 mb-1.5">System Capacity (kW)</label>
+                                    <select id="system-capacity" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none text-slate-900 bg-white">
+                                        <option value="2 kW">2 kW (Small Home)</option>
+                                        <option value="3 kW" selected>3 kW (Most Popular Home)</option>
+                                        <option value="5 kW">5 kW (Large Home / Villa)</option>
+                                        <option value="8 kW">8 kW</option>
+                                        <option value="10 kW">10 kW (Commercial / Large Home)</option>
+                                        <option value="15 kW+">15 kW+ (Industrial / School / Hospital)</option>
+                                        <option value="Not Sure">Not Sure - Need Free Advice</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-bold text-slate-700 mb-1.5">Message / Roof Details (Optional)</label>
+                                <textarea id="message" rows="3" placeholder="Tell us about your average electricity bill, roof type (RCC/Tin shed), or subsidy query..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 focus:outline-none text-slate-900"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-extrabold text-base py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-5 h-5"></i>
+                                <span>Submit & Book Free Site Survey</span>
+                            </button>
+                            <p class="text-xs text-center text-slate-500">
+                                We respect your privacy. Our solar advisor will call you within 2 working hours.
+                            </p>
+                        </form>
+
+                        <!-- Instant Interactive Confirmation Card (Hidden initially) -->
+                        <div id="form-confirmation" class="hidden text-center py-8 px-4 space-y-4">
+                            <div class="w-16 h-16 bg-emerald-100 text-emerald-700 rounded-full flex items-center justify-center mx-auto">
+                                <i data-lucide="check-circle" class="w-10 h-10"></i>
+                            </div>
+                            <h3 class="text-2xl font-extrabold text-slate-900">धन्यवाद! Request Received</h3>
+                            <p id="confirmation-details" class="text-slate-600 max-w-md mx-auto text-sm sm:text-base"></p>
+                            <div class="pt-4 flex flex-col sm:flex-row justify-center gap-3">
+                                <a id="whatsapp-confirm-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-bold py-3 px-6 rounded-xl text-sm shadow">
+                                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                    <span>Send Details on WhatsApp Now</span>
+                                </a>
+                                <button type="button" onclick="resetSurveyForm()" class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-3 px-6 rounded-xl text-sm">
+                                    <span>Submit Another Enquiry</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="bg-slate-950 text-slate-300 pt-14 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                
+                <!-- Brand -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-700 flex items-center justify-center text-amber-400">
+                            <i data-lucide="sun" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <span class="text-xl font-extrabold text-white">Shagun<span class="text-emerald-400">Solar</span></span>
+                            <p class="text-[11px] font-semibold text-amber-400">शगुन सोलर</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Empowering homes, farms, and industries across Uttar Pradesh with reliable, high-efficiency rooftop solar power systems & ₹1,08,000 subsidy support.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#home" class="hover:text-amber-400 transition-colors">Home</a></li>
+                        <li><a href="#calculator" class="hover:text-amber-400 transition-colors">Solar Savings Calculator</a></li>
+                        <li><a href="#services" class="hover:text-amber-400 transition-colors">Our Solar Services</a></li>
+                        <li><a href="#packages" class="hover:text-amber-400 transition-colors">PM Surya Ghar Packages</a></li>
+                        <li><a href="#contact" class="hover:text-amber-400 transition-colors">Book Free Site Survey</a></li>
+                    </ul>
+                </div>
+
+                <!-- Service Areas -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Service Areas (Uttar Pradesh)</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><strong class="text-slate-200">Western & NCR UP:</strong> Meerut, Muzaffarnagar, Saharanpur, Shamli, Baghpat, Ghaziabad, Noida, Bulandshahr, Hapur</li>
+                        <li><strong class="text-slate-200">Central & East UP:</strong> Moradabad, Bareilly, Aligarh, Agra, Lucknow, Kanpur, Prayagraj, Varanasi & All UP</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="phone" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                            <a href="tel:+918754700321" class="hover:text-white">+91 87547 00321</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i data-lucide="mail" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                            <a href="mailto:somparveen0@gmail.com" class="hover:text-white">somparveen0@gmail.com</a>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <i data-lucide="clock" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i>
+                            <span>Mon – Sat: 9:30 AM – 7:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 Shagun Solar (शगुन सोलर) - Uttar Pradesh. All Rights Reserved.</p>
+                <p>MNRE / UPNEDA / PM Surya Ghar Muft Bijli Yojana Compliant Rooftop Solar Solutions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Action Button -->
+    <a href="https://wa.me/918754700321?text=Namaste%20Shagun%20Solar!%20Mujhe%20Uttar%20Pradesh%20mein%20rooftop%20solar%20(Rs%201,08,000%20subsidy)%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 bg-[#25D366] hover:bg-[#20bd5a] text-slate-950 font-bold px-4 py-3 rounded-full shadow-2xl flex items-center gap-2 transition-transform hover:scale-105">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+        <span class="hidden sm:inline text-sm">Chat on WhatsApp</span>
+    </a>
+
+    <!-- JavaScript for Interactivity, Calculator & Form Logic -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Solar Calculator State & Logic
+        let propertyType = 'residential';
+        let currentRecommendedKw = 3;
+
+        const billSlider = document.getElementById('bill-slider');
+        const billInput = document.getElementById('bill-input');
+        const btnResidential = document.getElementById('btn-residential');
+        const btnCommercial = document.getElementById('btn-commercial');
+        const subsidyNote = document.getElementById('subsidy-note');
+
+        // Output elements
+        const resKwEl = document.getElementById('res-kw');
+        const resAreaEl = document.getElementById('res-area');
+        const resTotalCostEl = document.getElementById('res-total-cost');
+        const resCentralSubsidyEl = document.getElementById('res-central-subsidy');
+        const resStateSubsidyEl = document.getElementById('res-state-subsidy');
+        const rowCentralSubsidy = document.getElementById('row-central-subsidy');
+        const rowStateSubsidy = document.getElementById('row-state-subsidy');
+        const resSubsidyEl = document.getElementById('res-subsidy');
+        const resNetCostEl = document.getElementById('res-net-cost');
+        const resSavingsEl = document.getElementById('res-savings');
+
+        function formatINR(num) {
+            return '₹' + Math.round(num).toLocaleString('en-IN');
+        }
+
+        function setPropertyType(type) {
+            propertyType = type;
+            if (type === 'residential') {
+                btnResidential.className = 'py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 bg-emerald-700 text-white shadow transition-all';
+                btnCommercial.className = 'py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 text-slate-600 hover:text-slate-900 transition-all';
+                subsidyNote.innerHTML = `
+                    <i data-lucide="info" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
+                    <div class="text-xs sm:text-sm text-amber-900">
+                        <strong>Uttar Pradesh Double Subsidy Slab (Central + UPNEDA):</strong><br>
+                        • <strong>1 kW:</strong> ₹30,000 (केंद्र) + ₹15,000 (UP) = <strong>₹45,000</strong><br>
+                        • <strong>2 kW:</strong> ₹60,000 (केंद्र) + ₹30,000 (UP) = <strong>₹90,000</strong><br>
+                        • <strong>3 kW & above:</strong> ₹78,000 (केंद्र) + ₹30,000 (UP) = <strong>₹1,08,000 Total DBT!</strong>
+                    </div>
+                `;
+            } else {
+                btnCommercial.className = 'py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 bg-emerald-700 text-white shadow transition-all';
+                btnResidential.className = 'py-3 px-4 rounded-xl font-bold text-sm flex items-center justify-center gap-2 text-slate-600 hover:text-slate-900 transition-all';
+                subsidyNote.innerHTML = `
+                    <i data-lucide="briefcase" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
+                    <div class="text-xs sm:text-sm text-amber-900">
+                        <strong>Commercial / Industrial Benefit:</strong> Direct govt. subsidy applies only to residential homes, while commercial buyers enjoy <strong>40% Accelerated Depreciation</strong> tax savings & 3-year ROI!
+                    </div>
+                `;
+            }
+            lucide.createIcons();
+            calculateSolar();
+        }
+
+        function calculateSolar() {
+            let monthlyBill = parseFloat(billInput.value);
+            if (isNaN(monthlyBill) || monthlyBill < 500) {
+                monthlyBill = 500;
+            }
+
+            // Avg UP tariff ~ ₹8/unit; 1 kW generates ~125-135 units/month (~₹1,050/month)
+            const monthlyGenerationValuePerKw = propertyType === 'residential' ? 1050 : 1150;
+            let recommendedKw = Math.max(1, Math.ceil(monthlyBill / monthlyGenerationValuePerKw));
+            currentRecommendedKw = recommendedKw;
+
+            // Roof area ~ 100 sq ft per kW
+            const roofArea = recommendedKw * 100;
+
+            // Estimated turnkey system cost per kW (Uttar Pradesh competitive rates)
+            let costPerKw = 62000;
+            if (recommendedKw === 1) costPerKw = 68000;
+            else if (recommendedKw === 2) costPerKw = 65000;
+            else if (recommendedKw >= 10) costPerKw = 56000;
+
+            const totalCost = recommendedKw * costPerKw;
+
+            // PM Surya Ghar (Central) + UPNEDA (UP State) Subsidy calculation
+            let centralSubsidy = 0;
+            let stateSubsidy = 0;
+            if (propertyType === 'residential') {
+                if (recommendedKw === 1) {
+                    centralSubsidy = 30000;
+                    stateSubsidy = 15000;
+                } else if (recommendedKw === 2) {
+                    centralSubsidy = 60000;
+                    stateSubsidy = 30000;
+                } else if (recommendedKw >= 3) {
+                    centralSubsidy = 78000;
+                    stateSubsidy = 30000;
+                }
+            }
+            const subsidy = centralSubsidy + stateSubsidy;
+
+            const netCost = Math.max(0, totalCost - subsidy);
+            // Estimated annual savings (~90% of annual bill)
+            const annualSavings = monthlyBill * 12 * 0.90;
+
+            // Update DOM
+            resKwEl.textContent = `${recommendedKw} kW System`;
+            resAreaEl.textContent = `${roofArea.toLocaleString('en-IN')} sq. ft.`;
+            resTotalCostEl.textContent = formatINR(totalCost);
+
+            if (propertyType === 'residential') {
+                rowCentralSubsidy.classList.remove('hidden');
+                rowStateSubsidy.classList.remove('hidden');
+                resCentralSubsidyEl.textContent = `- ${formatINR(centralSubsidy)}`;
+                resStateSubsidyEl.textContent = `- ${formatINR(stateSubsidy)}`;
+                resSubsidyEl.textContent = `- ${formatINR(subsidy)}`;
+            } else {
+                rowCentralSubsidy.classList.add('hidden');
+                rowStateSubsidy.classList.add('hidden');
+                resSubsidyEl.textContent = '₹0 (Commercial)';
+            }
+
+            resNetCostEl.textContent = formatINR(netCost);
+            resSavingsEl.textContent = `${formatINR(annualSavings)} / year`;
+        }
+
+        // Sync Slider and Input Box
+        billSlider.addEventListener('input', (e) => {
+            billInput.value = e.target.value;
+            calculateSolar();
+        });
+
+        billInput.addEventListener('input', (e) => {
+            const val = parseFloat(e.target.value);
+            if (!isNaN(val)) {
+                billSlider.value = Math.min(50000, Math.max(500, val));
+                calculateSolar();
+            }
+        });
+
+        // Pre-fill Contact Form from Calculator
+        function applyCalculatorToForm() {
+            const capacitySelect = document.getElementById('system-capacity');
+            const messageBox = document.getElementById('message');
+            const billVal = billInput.value;
+
+            // Match closest option in dropdown
+            let targetOption = 'Not Sure';
+            if (currentRecommendedKw <= 2) targetOption = '2 kW';
+            else if (currentRecommendedKw <= 4) targetOption = '3 kW';
+            else if (currentRecommendedKw <= 6) targetOption = '5 kW';
+            else if (currentRecommendedKw <= 9) targetOption = '8 kW';
+            else if (currentRecommendedKw <= 14) targetOption = '10 kW';
+            else targetOption = '15 kW+';
+
+            capacitySelect.value = targetOption;
+            messageBox.value = `Interested in ${currentRecommendedKw} kW (${propertyType === 'residential' ? 'Residential' : 'Commercial'}) solar system. My average monthly electricity bill is around ₹${Number(billVal).toLocaleString('en-IN')}. Please share a quote & site survey slot.`;
+
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('full-name').focus();
+        }
+
+        // Pre-fill Contact Form from Package Cards
+        function selectPackage(packageName) {
+            const capacitySelect = document.getElementById('system-capacity');
+            const messageBox = document.getElementById('message');
+
+            if (packageName.includes('3 kW')) capacitySelect.value = '3 kW';
+            else if (packageName.includes('5 kW')) capacitySelect.value = '5 kW';
+            else if (packageName.includes('10 kW')) capacitySelect.value = '10 kW';
+
+            messageBox.value = `I would like to book a free site survey and get detailed pricing for the "${packageName}" package.`;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('full-name').focus();
+        }
+
+        // Contact Form Submission Handler
+        const surveyForm = document.getElementById('survey-form');
+        const formConfirmation = document.getElementById('form-confirmation');
+        const confirmationDetails = document.getElementById('confirmation-details');
+        const whatsappConfirmLink = document.getElementById('whatsapp-confirm-link');
+
+        surveyForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('full-name').value.trim();
+            const phone = document.getElementById('phone-number').value.trim();
+            const city = document.getElementById('city-village').value.trim();
+            const capacity = document.getElementById('system-capacity').value;
+            const msg = document.getElementById('message').value.trim();
+
+            confirmationDetails.innerHTML = `Namaste <strong>${name}</strong>! Your free site survey request for a <strong>${capacity}</strong> solar system in <strong>${city}</strong> has been registered. Our engineer will contact you at <strong>${phone}</strong> shortly.`;
+
+            const waText = encodeURIComponent(
+                `Namaste Shagun Solar (UP)! I have submitted a Free Site Survey request:\n` +
+                `• Name: ${name}\n` +
+                `• Phone: ${phone}\n` +
+                `• UP Location: ${city}\n` +
+                `• System: ${capacity}\n` +
+                (msg ? `• Note: ${msg}` : '')
+            );
+            whatsappConfirmLink.href = `https://wa.me/918754700321?text=${waText}`;
+
+            surveyForm.classList.add('hidden');
+            formConfirmation.classList.remove('hidden');
+            lucide.createIcons();
+        });
+
+        function resetSurveyForm() {
+            surveyForm.reset();
+            formConfirmation.classList.add('hidden');
+            surveyForm.classList.remove('hidden');
+        }
+
+        // Run initial calculation on page load
+        calculateSolar();
+    </script>
+</body>
+</html>
